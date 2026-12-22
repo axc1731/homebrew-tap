@@ -1,7 +1,7 @@
 cask "fritax-2025" do
   # NOTE: "2025" is not a version number, but an intrinsic part of the product name
-  version "25.3.26"
-  sha256 "6daa1f2d1446b5d8872f8754d567e9d7d2e52146add291806023ec35a6a29929"
+  version "25.3.32"
+  sha256 "20f2e6774773bd63250b8bf0d73d51212e3aa1378d0f87e218203f69cd2b1897"
 
   # NOTE: the URL is unversioned: Ringler's new download endpoint (since 2026-12)
   # always serves the latest build of FriTax 2025 (taxyear=2025) via a 302 to a
