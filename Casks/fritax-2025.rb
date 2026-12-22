@@ -48,7 +48,4 @@ cask "fritax-2025" do
     "~/Library/Saved Application State/com.install4j.NP-FR-2025.*.savedState",
   ]
 
-  caveats do
-    requires_rosetta
-  end
 end
